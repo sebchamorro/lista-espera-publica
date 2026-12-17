@@ -93,10 +93,9 @@ install.packages(c(
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/<USUARIO>/<REPOSITORIO>.git
-cd <REPOSITORIO>
+git clone https://github.com/sebchamorro/lista-espera-publica.git
+cd lista-espera-publica
 ```
-
 Luego abre `lista-espera-aps.Rproj` en RStudio (así el directorio de trabajo
 queda en la raíz del proyecto, que es donde los scripts buscan `data/`).
 

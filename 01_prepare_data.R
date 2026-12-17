@@ -68,9 +68,9 @@ leer_le <- function(path) {
 }
 
 cat("▶ Cargando archivos fuente…\n")
-cecosf <- leer_le("data/synthetic/cecosf.xlsx")
-cc     <- leer_le("data/synthetic/cc.xlsx")
-cca    <- leer_le("data/synthetic/cca.xlsx")
+cecosf <- leer_le("data/raw/cecosf.xlsx")
+cc     <- leer_le("data/raw/cc.xlsx")
+cca    <- leer_le("data/raw/cca.xlsx")
 
 le_raw <- bind_rows(
   mutate(cecosf, fuente = "CECOSF"),
