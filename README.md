@@ -110,8 +110,9 @@ cp data/synthetic/*.xlsx data/raw/
 (En Windows: copia los tres archivos de `data\synthetic\` a `data\raw\` con el
 Explorador.)
 
-**Con tus datos reales:** exporta desde SISMAULE las listas de espera y guárdalas
-como `data/raw/cecosf.xlsx`, `data/raw/cc.xlsx` y `data/raw/cca.xlsx`.
+**Con tus datos reales:** exporta desde SISMAULE las listas de espera
+siguiendo el [tutorial de exportación desde SISMAULE](https://sebchamorro.github.io/reportes/tutorial-sismaule/)
+y guárdalas como `data/raw/cecosf.xlsx`, `data/raw/cc.xlsx` y `data/raw/cca.xlsx`.
 Esta carpeta está en `.gitignore`: git no la sube nunca. Verifícalo con
 `git status`, que no debe listar esos archivos.
 
